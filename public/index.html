@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CineBook — Book tickets</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a href="/" class="brand">🎬 CineBook</a>
+    <nav><a href="/booking.html" data-cy="nav-lookup">Find my booking</a></nav>
+  </header>
+
+  <main class="layout">
+    <section class="card">
+      <h1>Book tickets</h1>
+      <p class="muted">Screening: <strong>The Last Test Case</strong> · Hall 3</p>
+
+      <form id="booking-form" data-cy="booking-form" novalidate>
+        <div class="field">
+          <label for="name">Full name</label>
+          <input id="name" name="name" type="text" data-cy="name" autocomplete="off" />
+          <span class="error" data-cy="error-name"></span>
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="text" data-cy="email" autocomplete="off" />
+          <span class="error" data-cy="error-email"></span>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label for="age">Age</label>
+            <input id="age" name="age" type="text" inputmode="numeric" data-cy="age" />
+            <span class="error" data-cy="error-age"></span>
+          </div>
+          <div class="field">
+            <label for="tickets">Tickets (1–10)</label>
+            <input id="tickets" name="tickets" type="text" inputmode="numeric" data-cy="tickets" />
+            <span class="error" data-cy="error-tickets"></span>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="type">Ticket type</label>
+          <select id="type" name="type" data-cy="type">
+            <option value="">— choose —</option>
+            <option value="regular">Regular</option>
+            <option value="student">Student (16–25)</option>
+            <option value="senior">Senior (60+)</option>
+          </select>
+          <span class="error" data-cy="error-type"></span>
+        </div>
+
+        <fieldset class="field">
+          <legend>Day</legend>
+          <label class="inline"><input type="radio" name="day" value="weekday" data-cy="day-weekday" /> Weekday</label>
+          <label class="inline"><input type="radio" name="day" value="weekend" data-cy="day-weekend" /> Weekend</label>
+          <span class="error" data-cy="error-day"></span>
+        </fieldset>
+
+        <div class="server-error" data-cy="server-error" hidden></div>
+        <button type="submit" class="btn primary" data-cy="submit">Book now</button>
+      </form>
+    </section>
+
+    <aside class="card quote" data-cy="quote">
+      <h2>Your price</h2>
+      <dl>
+        <dt>Per ticket</dt><dd data-cy="price-per-ticket">—</dd>
+        <dt>Discount</dt><dd data-cy="price-discount">—</dd>
+        <dt>Group discount</dt><dd data-cy="price-group">—</dd>
+      </dl>
+      <p class="total">Total <span data-cy="price-total">—</span></p>
+      <p class="muted small">Seniors 40% off · Students 25% off on weekdays · 10% off groups of 5+ (not with senior).</p>
+    </aside>
+  </main>
+
+  <script src="/rules.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,182 @@
+[
+  {
+    "rule": "R1",
+    "type": "regular",
+    "age": "30",
+    "day": "weekday",
+    "tickets": "2",
+    "group": false,
+    "expected": {
+      "perTicket": "100.00 EGP",
+      "discount": "0%",
+      "group": "No",
+      "total": "200.00 EGP",
+      "totalNumber": 200.0
+    }
+  },
+  {
+    "rule": "R2",
+    "type": "regular",
+    "age": "30",
+    "day": "weekday",
+    "tickets": "5",
+    "group": true,
+    "expected": {
+      "perTicket": "100.00 EGP",
+      "discount": "0%",
+      "group": "Yes (10%)",
+      "total": "450.00 EGP",
+      "totalNumber": 450.0
+    }
+  },
+  {
+    "rule": "R3",
+    "type": "regular",
+    "age": "30",
+    "day": "weekend",
+    "tickets": "2",
+    "group": false,
+    "expected": {
+      "perTicket": "120.00 EGP",
+      "discount": "0%",
+      "group": "No",
+      "total": "240.00 EGP",
+      "totalNumber": 240.0
+    }
+  },
+  {
+    "rule": "R4",
+    "type": "regular",
+    "age": "30",
+    "day": "weekend",
+    "tickets": "5",
+    "group": true,
+    "expected": {
+      "perTicket": "120.00 EGP",
+      "discount": "0%",
+      "group": "Yes (10%)",
+      "total": "540.00 EGP",
+      "totalNumber": 540.0
+    }
+  },
+  {
+    "rule": "R5",
+    "type": "student",
+    "age": "20",
+    "day": "weekday",
+    "tickets": "2",
+    "group": false,
+    "expected": {
+      "perTicket": "100.00 EGP",
+      "discount": "25%",
+      "group": "No",
+      "total": "150.00 EGP",
+      "totalNumber": 150.0
+    }
+  },
+  {
+    "rule": "R6",
+    "type": "student",
+    "age": "20",
+    "day": "weekday",
+    "tickets": "5",
+    "group": true,
+    "expected": {
+      "perTicket": "100.00 EGP",
+      "discount": "25%",
+      "group": "Yes (10%)",
+      "total": "337.50 EGP",
+      "totalNumber": 337.5
+    }
+  },
+  {
+    "rule": "R7",
+    "type": "student",
+    "age": "20",
+    "day": "weekend",
+    "tickets": "2",
+    "group": false,
+    "expected": {
+      "perTicket": "120.00 EGP",
+      "discount": "0%",
+      "group": "No",
+      "total": "240.00 EGP",
+      "totalNumber": 240.0
+    }
+  },
+  {
+    "rule": "R8",
+    "type": "student",
+    "age": "20",
+    "day": "weekend",
+    "tickets": "5",
+    "group": true,
+    "expected": {
+      "perTicket": "120.00 EGP",
+      "discount": "0%",
+      "group": "Yes (10%)",
+      "total": "540.00 EGP",
+      "totalNumber": 540.0
+    }
+  },
+  {
+    "rule": "R9",
+    "type": "senior",
+    "age": "65",
+    "day": "weekday",
+    "tickets": "2",
+    "group": false,
+    "expected": {
+      "perTicket": "100.00 EGP",
+      "discount": "40%",
+      "group": "No",
+      "total": "120.00 EGP",
+      "totalNumber": 120.0
+    }
+  },
+  {
+    "rule": "R10",
+    "type": "senior",
+    "age": "65",
+    "day": "weekday",
+    "tickets": "5",
+    "group": false,
+    "expected": {
+      "perTicket": "100.00 EGP",
+      "discount": "40%",
+      "group": "No",
+      "total": "300.00 EGP",
+      "totalNumber": 300.0
+    }
+  },
+  {
+    "rule": "R11",
+    "type": "senior",
+    "age": "65",
+    "day": "weekend",
+    "tickets": "2",
+    "group": false,
+    "expected": {
+      "perTicket": "120.00 EGP",
+      "discount": "40%",
+      "group": "No",
+      "total": "144.00 EGP",
+      "totalNumber": 144.0
+    }
+  },
+  {
+    "rule": "R12",
+    "type": "senior",
+    "age": "65",
+    "day": "weekend",
+    "tickets": "5",
+    "group": false,
+    "expected": {
+      "perTicket": "120.00 EGP",
+      "discount": "40%",
+      "group": "No",
+      "total": "360.00 EGP",
+      "totalNumber": 360.0
+    }
+  }
+]

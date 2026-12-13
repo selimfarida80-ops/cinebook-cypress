@@ -1,0 +1,24 @@
+{
+  "name": "cinebook-cypress-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CineBook ticket booking app (system under test) with a Cypress end-to-end and API test suite.",
+  "main": "server.js",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "cy:open": "cypress open --e2e",
+    "cy:run": "cypress run",
+    "cy:run:chrome": "cypress run --browser chrome",
+    "cy:report": "cypress run --reporter mochawesome --reporter-options reportDir=cypress/reports,overwrite=false,html=true,json=true,charts=true",
+    "test": "start-server-and-test start http-get://localhost:3000 cy:run",
+    "test:report": "start-server-and-test start http-get://localhost:3000 cy:report"
+  },
+  "devDependencies": {
+    "cypress": "^16.3.0",
+    "mochawesome": "^7.1.3",
+    "start-server-and-test": "^2.0.12"
+  }
+}

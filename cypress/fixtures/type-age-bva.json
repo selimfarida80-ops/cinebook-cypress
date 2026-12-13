@@ -1,0 +1,53 @@
+[
+  {
+    "id": "TA-01",
+    "technique": "BVA",
+    "class": "student, age 15 (min-1)",
+    "type": "student",
+    "age": "15",
+    "valid": false,
+    "error": "Student tickets are for ages 16-25"
+  },
+  {
+    "id": "TA-02",
+    "technique": "BVA",
+    "class": "student, age 16 (min)",
+    "type": "student",
+    "age": "16",
+    "valid": true
+  },
+  {
+    "id": "TA-03",
+    "technique": "BVA",
+    "class": "student, age 25 (max)",
+    "type": "student",
+    "age": "25",
+    "valid": true
+  },
+  {
+    "id": "TA-04",
+    "technique": "BVA",
+    "class": "student, age 26 (max+1)",
+    "type": "student",
+    "age": "26",
+    "valid": false,
+    "error": "Student tickets are for ages 16-25"
+  },
+  {
+    "id": "TA-05",
+    "technique": "BVA",
+    "class": "senior, age 59 (min-1)",
+    "type": "senior",
+    "age": "59",
+    "valid": false,
+    "error": "Senior tickets are for ages 60+"
+  },
+  {
+    "id": "TA-06",
+    "technique": "BVA",
+    "class": "senior, age 60 (min)",
+    "type": "senior",
+    "age": "60",
+    "valid": true
+  }
+]

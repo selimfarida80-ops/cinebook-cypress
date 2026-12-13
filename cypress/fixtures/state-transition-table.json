@@ -1,0 +1,122 @@
+[
+  {
+    "from": "PENDING",
+    "setup": [],
+    "action": "pay",
+    "expected": "PAID"
+  },
+  {
+    "from": "PENDING",
+    "setup": [],
+    "action": "cancel",
+    "expected": "CANCELLED"
+  },
+  {
+    "from": "PENDING",
+    "setup": [],
+    "action": "checkin",
+    "expected": null
+  },
+  {
+    "from": "PAID",
+    "setup": [
+      "pay"
+    ],
+    "action": "pay",
+    "expected": null
+  },
+  {
+    "from": "PAID",
+    "setup": [
+      "pay"
+    ],
+    "action": "cancel",
+    "expected": "REFUNDED"
+  },
+  {
+    "from": "PAID",
+    "setup": [
+      "pay"
+    ],
+    "action": "checkin",
+    "expected": "USED"
+  },
+  {
+    "from": "CANCELLED",
+    "setup": [
+      "cancel"
+    ],
+    "action": "pay",
+    "expected": null
+  },
+  {
+    "from": "CANCELLED",
+    "setup": [
+      "cancel"
+    ],
+    "action": "cancel",
+    "expected": null
+  },
+  {
+    "from": "CANCELLED",
+    "setup": [
+      "cancel"
+    ],
+    "action": "checkin",
+    "expected": null
+  },
+  {
+    "from": "REFUNDED",
+    "setup": [
+      "pay",
+      "cancel"
+    ],
+    "action": "pay",
+    "expected": null
+  },
+  {
+    "from": "REFUNDED",
+    "setup": [
+      "pay",
+      "cancel"
+    ],
+    "action": "cancel",
+    "expected": null
+  },
+  {
+    "from": "REFUNDED",
+    "setup": [
+      "pay",
+      "cancel"
+    ],
+    "action": "checkin",
+    "expected": null
+  },
+  {
+    "from": "USED",
+    "setup": [
+      "pay",
+      "checkin"
+    ],
+    "action": "pay",
+    "expected": null
+  },
+  {
+    "from": "USED",
+    "setup": [
+      "pay",
+      "checkin"
+    ],
+    "action": "cancel",
+    "expected": null
+  },
+  {
+    "from": "USED",
+    "setup": [
+      "pay",
+      "checkin"
+    ],
+    "action": "checkin",
+    "expected": null
+  }
+]

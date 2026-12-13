@@ -1,0 +1,85 @@
+[
+  {
+    "id": "TK-01",
+    "technique": "BVA",
+    "class": "below minimum (min-1)",
+    "value": "0",
+    "valid": false,
+    "error": "You can book 1 to 10 tickets"
+  },
+  {
+    "id": "TK-02",
+    "technique": "BVA",
+    "class": "minimum",
+    "value": "1",
+    "valid": true
+  },
+  {
+    "id": "TK-03",
+    "technique": "BVA",
+    "class": "min+1",
+    "value": "2",
+    "valid": true
+  },
+  {
+    "id": "TK-04",
+    "technique": "EP",
+    "class": "nominal valid",
+    "value": "5",
+    "valid": true
+  },
+  {
+    "id": "TK-05",
+    "technique": "BVA",
+    "class": "max-1",
+    "value": "9",
+    "valid": true
+  },
+  {
+    "id": "TK-06",
+    "technique": "BVA",
+    "class": "maximum",
+    "value": "10",
+    "valid": true
+  },
+  {
+    "id": "TK-07",
+    "technique": "BVA",
+    "class": "above maximum (max+1)",
+    "value": "11",
+    "valid": false,
+    "error": "You can book 1 to 10 tickets"
+  },
+  {
+    "id": "TK-08",
+    "technique": "EP",
+    "class": "negative number",
+    "value": "-3",
+    "valid": false,
+    "error": "You can book 1 to 10 tickets"
+  },
+  {
+    "id": "TK-09",
+    "technique": "EP",
+    "class": "non-numeric",
+    "value": "abc",
+    "valid": false,
+    "error": "Tickets must be a whole number"
+  },
+  {
+    "id": "TK-10",
+    "technique": "EP",
+    "class": "decimal",
+    "value": "2.5",
+    "valid": false,
+    "error": "Tickets must be a whole number"
+  },
+  {
+    "id": "TK-11",
+    "technique": "EP",
+    "class": "empty",
+    "value": "",
+    "valid": false,
+    "error": "Tickets must be a whole number"
+  }
+]

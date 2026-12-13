@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CineBook — My booking</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a href="/" class="brand">🎬 CineBook</a>
+    <nav><a href="/" data-cy="nav-book">Book tickets</a></nav>
+  </header>
+
+  <main class="layout single">
+    <section class="card">
+      <h1>My booking</h1>
+
+      <form id="lookup" class="lookup" data-cy="lookup-form">
+        <input type="text" name="id" placeholder="Booking ID, e.g. BK-1001" data-cy="lookup-id" />
+        <button class="btn" type="submit" data-cy="lookup-submit">Find</button>
+      </form>
+
+      <div class="banner success" data-cy="created-banner" hidden>Booking created! Pay to confirm your seats.</div>
+      <div class="banner" data-cy="message" hidden></div>
+
+      <div id="details" data-cy="details" hidden>
+        <p class="booking-id">Booking <strong data-cy="booking-id"></strong>
+          <span class="badge" data-cy="status"></span></p>
+        <dl class="grid">
+          <dt>Name</dt><dd data-cy="detail-name"></dd>
+          <dt>Tickets</dt><dd data-cy="detail-tickets"></dd>
+          <dt>Type</dt><dd data-cy="detail-type"></dd>
+          <dt>Day</dt><dd data-cy="detail-day"></dd>
+          <dt>Total</dt><dd data-cy="detail-total"></dd>
+          <dt>History</dt><dd data-cy="detail-history"></dd>
+        </dl>
+        <div class="actions">
+          <button class="btn primary" data-cy="btn-pay" data-action="pay">Pay</button>
+          <button class="btn" data-cy="btn-checkin" data-action="checkin">Check in</button>
+          <button class="btn danger" data-cy="btn-cancel" data-action="cancel">Cancel</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/rules.js"></script>
+  <script src="/booking.js"></script>
+</body>
+</html>

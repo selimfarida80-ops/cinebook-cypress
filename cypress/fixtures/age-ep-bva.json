@@ -1,0 +1,40 @@
+[
+  {
+    "id": "AG-01",
+    "technique": "BVA",
+    "class": "min-1",
+    "value": "0",
+    "valid": false,
+    "error": "Age must be between 1 and 120"
+  },
+  {
+    "id": "AG-02",
+    "technique": "BVA",
+    "class": "minimum",
+    "value": "1",
+    "valid": true
+  },
+  {
+    "id": "AG-03",
+    "technique": "BVA",
+    "class": "maximum",
+    "value": "120",
+    "valid": true
+  },
+  {
+    "id": "AG-04",
+    "technique": "BVA",
+    "class": "max+1",
+    "value": "121",
+    "valid": false,
+    "error": "Age must be between 1 and 120"
+  },
+  {
+    "id": "AG-05",
+    "technique": "EP",
+    "class": "non-numeric",
+    "value": "twenty",
+    "valid": false,
+    "error": "Age must be a whole number"
+  }
+]

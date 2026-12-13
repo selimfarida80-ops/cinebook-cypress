@@ -1,0 +1,48 @@
+[
+  {
+    "id": "NM-01",
+    "technique": "BVA",
+    "class": "length 1 (min-1)",
+    "value": "A",
+    "valid": false,
+    "error": "Name must be 2-30 characters"
+  },
+  {
+    "id": "NM-02",
+    "technique": "BVA",
+    "class": "length 2 (min)",
+    "value": "Al",
+    "valid": true
+  },
+  {
+    "id": "NM-03",
+    "technique": "BVA",
+    "class": "length 30 (max)",
+    "value": "Abcdefghij Klmnopqrst Uvwxyzab",
+    "valid": true
+  },
+  {
+    "id": "NM-04",
+    "technique": "BVA",
+    "class": "length 31 (max+1)",
+    "value": "Abcdefghij Klmnopqrst Uvwxyzabc",
+    "valid": false,
+    "error": "Name must be 2-30 characters"
+  },
+  {
+    "id": "NM-05",
+    "technique": "EP",
+    "class": "contains digits",
+    "value": "Mona 3",
+    "valid": false,
+    "error": "Name may contain letters and spaces only"
+  },
+  {
+    "id": "NM-06",
+    "technique": "EP",
+    "class": "empty",
+    "value": "",
+    "valid": false,
+    "error": "Name is required"
+  }
+]

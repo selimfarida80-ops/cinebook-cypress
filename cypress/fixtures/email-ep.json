@@ -1,0 +1,33 @@
+[
+  {
+    "id": "EM-01",
+    "technique": "EP",
+    "class": "well-formed",
+    "value": "omar.ali@uni.edu.eg",
+    "valid": true
+  },
+  {
+    "id": "EM-02",
+    "technique": "EP",
+    "class": "missing @",
+    "value": "omar.uni.edu",
+    "valid": false,
+    "error": "Email address is not valid"
+  },
+  {
+    "id": "EM-03",
+    "technique": "EP",
+    "class": "missing domain dot",
+    "value": "omar@uni",
+    "valid": false,
+    "error": "Email address is not valid"
+  },
+  {
+    "id": "EM-04",
+    "technique": "EP",
+    "class": "empty",
+    "value": "",
+    "valid": false,
+    "error": "Email is required"
+  }
+]
